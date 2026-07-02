@@ -1,0 +1,31 @@
+# This repo is structure-only: real notes/content never leave this machine.
+# Deny everything by default, then re-allow specific structural files.
+*
+
+# Walk into every directory to find allowed files.
+!*/
+
+# Top-level docs
+!.gitignore
+!README.md
+!CLAUDE.md
+!Welcome.md
+
+# Folder-level README files (navigation, not content)
+!*/README.md
+!*/*/README.md
+
+# Reusable templates (structure, not content)
+!wiki/templates/
+!wiki/templates/**
+
+# Actual content — explicitly excluded even where a broad rule above might catch it
+wiki/index.md
+wiki/log.md
+raw/zoom-transcripts/*.txt
+Clippings/
+"create a link.md"
+
+# Obsidian / OS cruft
+.obsidian/
+.DS_Store
